@@ -1,8 +1,8 @@
 <img src="assets/banner.png" width="100%" alt="Abdul Azziz Bian Azzura (Kuro Neko), Game Programmer and Backend Engineer. Tegal, Indonesia, UTC+7.">
 
 <p align="center">
-  <a href="https://abdul-azziz-bian-azzura.vercel.app/?lang=en"><img src="assets/button-portfolio.svg" height="38" alt="Portfolio"></a>
-  <a href="https://abdul-azziz-bian-azzura.vercel.app/cv-abdul-azziz-bian-azzura-en.pdf"><img src="assets/button-cv.svg" height="38" alt="Download CV"></a>
+  <a href="https://kuroneko-dev.vercel.app/?lang=en"><img src="assets/button-portfolio.svg" height="38" alt="Portfolio"></a>
+  <a href="https://kuroneko-dev.vercel.app/cv-abdul-azziz-bian-azzura-en.pdf"><img src="assets/button-cv.svg" height="38" alt="Download CV"></a>
   <a href="https://www.linkedin.com/in/abdul-azziz-bian-azzura"><img src="assets/button-linkedin.svg" height="38" alt="LinkedIn"></a>
   <a href="https://himemaru.itch.io"><img src="assets/button-itch.svg" height="38" alt="itch.io"></a>
   <a href="mailto:mail.abdulazziz@gmail.com"><img src="assets/button-email.svg" height="38" alt="Email"></a>
@@ -40,12 +40,12 @@ I build games from both sides: gameplay systems in **Unity and C#**, and the **N
     </td>
   </tr>
   <tr>
-    <td width="44%" valign="top"><a href="https://abdul-azziz-bian-azzura.vercel.app/game/the-arcanum?lang=en"><img src="assets/the-arcanum.jpg" width="100%" alt="The Arcanum"></a></td>
+    <td width="44%" valign="top"><a href="https://kuroneko-dev.vercel.app/game/the-arcanum?lang=en"><img src="assets/the-arcanum.jpg" width="100%" alt="The Arcanum"></a></td>
     <td width="56%" valign="top">
       <h3>The Arcanum</h3>
       <p><b>Game Programmer</b><br>A JRPG card roguelite set in the myths of Nusantara. In prototype.</p>
       <ul><li>Designed the battle flow with a state machine</li><li>Built seeded dungeon maps that can be resumed</li><li>Split the code into assemblies with hundreds of EditMode tests</li></ul>
-      <p><sub>Unity 6, C#, URP 2D, UniTask, Addressables</sub><br><a href="https://abdul-azziz-bian-azzura.vercel.app/game/the-arcanum?lang=en">Read the case study</a></p>
+      <p><sub>Unity 6, C#, URP 2D, UniTask, Addressables</sub><br><a href="https://kuroneko-dev.vercel.app/game/the-arcanum?lang=en">Read the case study</a></p>
     </td>
   </tr>
   <tr>
